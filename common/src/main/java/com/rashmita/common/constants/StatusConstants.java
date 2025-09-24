@@ -1,0 +1,16 @@
+package com.rashmita.common.constants;
+
+import lombok.AllArgsConstructor;
+import lombok.Getter;
+
+@Getter
+@AllArgsConstructor
+public enum StatusConstants {
+    CREATED("CREATED", 1),
+    UPDATED("UPDATED", 2),
+    DELETED("DELETED", 3),
+    BLOCKED("BLOCKED",4),
+    UNBLOCKED("UNBLOCKED",5);
+    private final String name;
+    private final int id;
+    }
